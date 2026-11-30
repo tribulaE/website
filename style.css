@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #111;
+  background: #fff;
+}
+.page { width: 80%; max-width: none; margin: 0; padding: 48px 20px 80px; }
+.photo { width: 208px; max-width: 60vw; height: auto; display: block; margin-bottom: 24px; }
+.photo-block { margin: 24px 0; }
+.site-photo { width: 540px; max-width: 100%; height: auto; display: block; }
+.caption { color: #555; font-size: 15px; margin-top: 8px; }
+h1 { font-size: 28px; margin: 0 0 16px; }
+h2 { font-size: 20px; margin: 40px 0 12px; }
+h3 { font-size: 17px; margin: 24px 0 8px; }
+a { color: #111; text-decoration: underline; text-underline-offset: 3px; }
+a:hover { opacity: .65; }
+.books { padding-left: 20px; }
+.books li { margin-bottom: 14px; }
+.book-title { font-style: italic; }
+.note, .muted { color: #555; font-size: 16px; }
+.resume-page { width: 65%; max-width: none; }
+.resume-img { width: 65%; height: auto; display: block; border: 1px solid #ddd; }
